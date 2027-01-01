@@ -1,0 +1,9 @@
+# Tested with Python 3.12.16
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.10          # optional: Wilcoxon signed-rank tests (compare_rl_random.py)
+pandas>=2.0          # optional: verification scripts
+python-docx>=1.0     # optional: verification scripts
+
+# Accelerated stress tests (optional, see stress_2027-01-01_33_networks/README_stress.md):
+#   g++ -O3 -std=c++17 -shared -fPIC fast_stress.cpp -o fast_stress.so

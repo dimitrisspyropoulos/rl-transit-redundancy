@@ -1,0 +1,22 @@
+Data provenance and licensing
+==============================
+
+The Rivera benchmark network data files (RiveraTravel.txt, RiveraDemand.txt,
+Rivera_coords.txt) originate from:
+
+    Mauttone, A. & Urquhart, M.E. (2009). A route set construction algorithm
+    for the transit network design problem. Computers & Operations Research,
+    36(8), 2440–2449. doi:10.1016/j.cor.2008.09.014
+
+The data describe the public transport network of Rivera, Uruguay (84 nodes,
+286 directed links, 15 bus routes) and have been widely used as a benchmark
+in transit network design research. They were obtained from the authors'
+publicly available supplementary material accompanying the above publication.
+
+The code in this repository is released under the MIT License (see LICENSE).
+The Rivera network data are redistributed here for research reproducibility
+under the assumption of fair academic use. If you are the rights holder and
+wish to restrict redistribution, please contact the repository maintainers.
+
+Users who prefer to obtain the data independently may refer to the original
+publication and its supplementary material.
