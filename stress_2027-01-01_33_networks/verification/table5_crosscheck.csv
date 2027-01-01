@@ -1,0 +1,17 @@
+indicator,attack,scope,article,recomputed,rounded,match
+CEF,random,all,0.95,0.9458556149732622,0.95,True
+CEF,random,within_p,0.89,0.8924837317636447,0.89,True
+CEF,targeted,all,0.57,0.5724074558298722,0.57,True
+CEF,targeted,within_p,0.42,0.42322172544606124,0.42,True
+CEF2,random,all,0.93,0.9314839572192514,0.93,True
+CEF2,random,within_p,0.85,0.8491483849080274,0.85,True
+CEF2,targeted,all,0.57,0.5683964254824512,0.57,True
+CEF2,targeted,within_p,0.4,0.39637866299294666,0.4,True
+Exposed demand,random,all,-0.84,-0.8444890143965968,-0.84,True
+Exposed demand,random,within_p,-0.68,-0.683440458869851,-0.68,True
+Exposed demand,targeted,all,-0.55,-0.5540698646164132,-0.55,True
+Exposed demand,targeted,within_p,-0.38,-0.37516635848093377,-0.38,True
+ATT,random,all,0.65,0.6529623153072439,0.65,True
+ATT,random,within_p,0.43,0.4315122038116632,0.43,True
+ATT,targeted,all,0.58,0.5761323750626777,0.58,True
+ATT,targeted,within_p,0.44,0.4405846957626649,0.44,True

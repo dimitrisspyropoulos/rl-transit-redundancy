@@ -1,0 +1,4 @@
+served_pct max_abs_error 1.4210854715202004e-14
+E max_abs_error 9.71445146547012e-17
+att max_abs_error 1.0658141036401503e-14
+Original Python verified 480 new-network scenarios (320 random, 160 targeted)

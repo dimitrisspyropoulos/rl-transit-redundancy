@@ -1,0 +1,16 @@
+{
+  "networks": 33,
+  "scenarios": 33330,
+  "random": 33000,
+  "targeted": 330,
+  "historical_scenarios_checked": 17170,
+  "historical_max_abs_errors": {
+    "served_pct": 0.0,
+    "E": 1.1102230246251565e-16,
+    "att": 1.4210854715202004e-14
+  },
+  "table4_cells": 54,
+  "table4_match": 52,
+  "table5_cells": 16,
+  "table5_match": 16
+}
