@@ -1,0 +1,11 @@
+MAIN STARTED | model = v8 8.1 | policy = random | seed = 44 | test steps/p = 800 | train = 4 x 200 | theta = 0.5
+R0: ATT=17.7856 CEF=1.1977 CEF2=1.1827 exposure=68.08% cost=32101.84
+OUTPUT FOLDER: C:\Users\user\Downloads\rivera_v8_1\rivera_v8_1\results\v8_parallel_batch_2026-10-01_21-50-49\v8_random_seed44_2026-10-02_10-34-14
+
+--- ΤΥΧΑΙΑ ΑΝΑΖΗΤΗΣΗ: 1600 βηματα ανα p (ιδιες αξιολογησεις με το RL) ---
+  [random] p=0.05: CEF2=1.5625 CEF=1.7824 ATT=19.00 exposure=33.9% cost=33380/33707
+  [random] p=0.10: CEF2=1.5892 CEF=1.9439 ATT=19.17 exposure=31.7% cost=35157/35312
+  [random] p=0.15: CEF2=1.6259 CEF=2.0224 ATT=19.51 exposure=28.0% cost=36900/36917
+  [random] p=0.20: CEF2=1.6260 CEF=2.0314 ATT=19.55 exposure=28.3% cost=37235/38522
+
+OUTPUT: C:\Users\user\Downloads\rivera_v8_1\rivera_v8_1\results\v8_parallel_batch_2026-10-01_21-50-49\v8_random_seed44_2026-10-02_10-34-14
