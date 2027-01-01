@@ -1,0 +1,11 @@
+MAIN STARTED | model = v8 8.1 | policy = random_short | seed = 47 | test steps/p = 800 | train = 4 x 200 | theta = 0.5
+R0: ATT=17.7856 CEF=1.1977 CEF2=1.1827 exposure=68.08% cost=32101.84
+OUTPUT FOLDER: C:\Users\user\Downloads\rivera_v8_1\rivera_v8_1\results\v8_parallel_batch_2026-10-04_13-38-47\v8_random_short_seed47_2026-10-05_07-24-29
+
+--- ΤΥΧΑΙΑ ΑΝΑΖΗΤΗΣΗ (ιδια βηματα με τη δοκιμη του RL): 800 βηματα ανα p ---
+  [random_short] p=0.05: CEF2=1.5654 CEF=1.8078 ATT=18.68 exposure=27.3% cost=33662/33707
+  [random_short] p=0.10: CEF2=1.6055 CEF=1.8719 ATT=18.82 exposure=25.6% cost=35123/35312
+  [random_short] p=0.15: CEF2=1.6353 CEF=1.9985 ATT=18.89 exposure=26.1% cost=36765/36917
+  [random_short] p=0.20: CEF2=1.6658 CEF=2.1714 ATT=19.34 exposure=25.4% cost=38457/38522
+
+OUTPUT: C:\Users\user\Downloads\rivera_v8_1\rivera_v8_1\results\v8_parallel_batch_2026-10-04_13-38-47\v8_random_short_seed47_2026-10-05_07-24-29

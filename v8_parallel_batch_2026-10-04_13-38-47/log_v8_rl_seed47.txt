@@ -1,0 +1,36 @@
+seekallpaths: διορθωμενη εκδοση, ΟΚ
+MAIN STARTED | model = v8 8.1 | policy = rl | seed = 47 | test steps/p = 800 | train = 4 x 200 | theta = 0.5
+R0: ATT=17.7856 CEF=1.1977 CEF2=1.1827 exposure=68.08% cost=32101.84
+OUTPUT FOLDER: C:\Users\user\Downloads\rivera_v8_1\rivera_v8_1\results\v8_parallel_batch_2026-10-04_13-38-47\v8_rl_seed47_2026-10-04_13-38-57
+
+--- ΕΚΠΑΙΔΕΥΣΗ 1/4 (eps=0.300) ---
+  [train1] p=0.05: CEF2=1.2559 CEF=1.3307 ATT=17.77 exposure=60.7% cost=33490/33707
+  [train1] p=0.10: CEF2=1.4515 CEF=1.5273 ATT=17.63 exposure=42.2% cost=35159/35312
+  [train1] p=0.15: CEF2=1.4967 CEF=1.6430 ATT=17.81 exposure=38.0% cost=36301/36917
+  [train1] p=0.20: CEF2=1.5506 CEF=1.7471 ATT=17.98 exposure=33.8% cost=37996/38522
+
+--- ΕΚΠΑΙΔΕΥΣΗ 2/4 (eps=0.192) ---
+  [train2] p=0.05: CEF2=1.3438 CEF=1.4402 ATT=17.72 exposure=40.5% cost=33605/33707
+  [train2] p=0.10: CEF2=1.4803 CEF=1.6183 ATT=17.94 exposure=37.8% cost=34321/35312
+  [train2] p=0.15: CEF2=1.5494 CEF=1.8419 ATT=18.06 exposure=32.1% cost=36537/36917
+  [train2] p=0.20: CEF2=1.5590 CEF=1.8574 ATT=18.05 exposure=31.8% cost=37520/38522
+
+--- ΕΚΠΑΙΔΕΥΣΗ 3/4 (eps=0.122) ---
+  [train3] p=0.05: CEF2=1.4772 CEF=1.5527 ATT=18.75 exposure=34.7% cost=33652/33707
+  [train3] p=0.10: CEF2=1.5219 CEF=1.7334 ATT=18.48 exposure=35.6% cost=35229/35312
+  [train3] p=0.15: CEF2=1.5562 CEF=1.8008 ATT=18.67 exposure=33.0% cost=36838/36917
+  [train3] p=0.20: CEF2=1.5598 CEF=1.8092 ATT=18.77 exposure=33.8% cost=37060/38522
+
+--- ΕΚΠΑΙΔΕΥΣΗ 4/4 (eps=0.078) ---
+  [train4] p=0.05: CEF2=1.4767 CEF=1.5722 ATT=18.28 exposure=37.7% cost=33666/33707
+  [train4] p=0.10: CEF2=1.5204 CEF=1.7856 ATT=18.14 exposure=35.8% cost=35296/35312
+  [train4] p=0.15: CEF2=1.5552 CEF=1.7625 ATT=18.98 exposure=31.8% cost=36359/36917
+  [train4] p=0.20: CEF2=1.5857 CEF=1.9488 ATT=19.31 exposure=29.8% cost=38431/38522
+
+--- ΔΟΚΙΜΗ (eps=0.050, καταστασεις στον Q: 89) ---
+  [test] p=0.05: CEF2=1.4810 CEF=1.6172 ATT=18.81 exposure=40.2% cost=33570/33707
+  [test] p=0.10: CEF2=1.5130 CEF=1.7098 ATT=18.74 exposure=39.2% cost=35304/35312
+  [test] p=0.15: CEF2=1.5600 CEF=1.8841 ATT=18.60 exposure=33.1% cost=36777/36917
+  [test] p=0.20: CEF2=1.5972 CEF=1.9917 ATT=18.61 exposure=30.2% cost=37942/38522
+
+OUTPUT: C:\Users\user\Downloads\rivera_v8_1\rivera_v8_1\results\v8_parallel_batch_2026-10-04_13-38-47\v8_rl_seed47_2026-10-04_13-38-57
